@@ -1,0 +1,9 @@
+campos:
+
+arquivo_semanal: a data que o arquivo de fipe foi pega
+is > 200.000,00: o robo ve se o veiculo custa mais de 200 mil reais e coloca "sim" ou "nao".
+criar novo fx: uma logica interna do analista. (ficou para uma definição depois)
+restricao?: uma logica interna do analista. ( se o modelo que a gente esta pegando eh restrito na companhia ou nao) (ficou para uma definição depois)
+
+cilindradas: tabela de peças (veiculo similar, ver se tem na tabela esse modelo similar alguma descrição desse veiculo, desse complemento. pegar o complemento e preencher aqui)
+
